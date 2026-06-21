@@ -1,6 +1,8 @@
-# ARIA — Agentic Reasoning & Intelligence Assistant
+![Banner](banner.png)
 
-ARIA (Agentic Reasoning & Intelligence Assistant) is an advanced local/cloud agent execution engine designed to coordinate multi-tool agentic loops. It runs on a client-server architecture using real-time WebSockets to stream thoughts, tool actions, and results into a futuristic frontend canvas.
+# ARIA — Agentic Reasoning &amp; Intelligence Assistant
+
+ARIA (Agentic Reasoning &amp; Intelligence Assistant) is an advanced local/cloud agent execution engine designed to coordinate multi-tool agentic loops. It runs on a client-server architecture using real-time WebSockets to stream thoughts, tool actions, and results into a futuristic frontend canvas.
 
 ---
 
